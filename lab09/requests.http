@@ -1,0 +1,14 @@
+### Список товаров
+GET http://localhost:8080/api/products
+
+### Создание товара
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{"sku":"LAB-001","name":"Товар","price":12.30,"quantity":10}
+
+### Списание товара: укажите фактический ID
+PATCH http://localhost:8080/api/products/1/stock
+Content-Type: application/json
+
+{"delta":-3}
